@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">IdaraNest Academic Portal Login Page Preview</title>
+  <desc id="svg-desc">Visual showcase of the IdaraNest Academic and Institute Portal login interface with navy architectural campus backdrop, IdaraNest crest, Institution Code, Email, Password fields, and Sign In button.</desc>
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081833" />
+      <stop offset="55%" stop-color="#0E2850" />
+      <stop offset="100%" stop-color="#14366B" />
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5B82E" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#F5B82E" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#F5B82E" stop-opacity="0.05" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#F5B82E" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F5B82E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#081833" />
+      <stop offset="100%" stop-color="#0E2850" />
+    </linearGradient>
+    <filter id="cardShadow" x="-12%" y="-10%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#030A18" flood-opacity="0.45" />
+    </filter>
+    <clipPath id="windowClip">
+      <rect x="0" y="0" width="800" height="620" rx="18" />
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="195" y="162" width="410" height="414" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#windowClip)">
+    <!-- Background -->
+    <rect width="800" height="620" fill="url(#stageBg)" />
+    <rect width="800" height="620" fill="url(#topGlow)" />
+
+    <!-- Browser Top Chrome -->
+    <rect width="800" height="42" fill="#061226" />
+    <line x1="0" y1="42" x2="800" y2="42" stroke="#1E3A63" stroke-width="1" />
+    <circle cx="24" cy="21" r="5.5" fill="#EF4444" fill-opacity="0.85" />
+    <circle cx="42" cy="21" r="5.5" fill="#F5B82E" fill-opacity="0.9" />
+    <circle cx="60" cy="21" r="5.5" fill="#22C55E" fill-opacity="0.85" />
+
+    <!-- Address Pill -->
+    <rect x="210" y="9" width="380" height="24" rx="12" fill="#0E2242" stroke="#234272" stroke-width="1" />
+    <rect x="225" y="17" width="8" height="7" rx="1.5" fill="#22C55E" />
+    <path d="M226.5,17 v-2 a2.5,2.5 0 0 1 5,0 v2" fill="none" stroke="#22C55E" stroke-width="1.3" />
+    <text x="400" y="25" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">portal.idaranest.com/login</text>
+
+    <!-- Live SSL Tag -->
+    <rect x="684" y="11" width="96" height="20" rx="10" fill="#16A34A" fill-opacity="0.18" stroke="#22C55E" stroke-opacity="0.4" stroke-width="1" />
+    <text x="732" y="24.5" text-anchor="middle" fill="#86EFAC" font-family="Segoe UI, system-ui, sans-serif" font-size="10" font-weight="700">TLS SECURED</text>
+
+    <!-- Subtle Architectural Grid & Facade Silhouette (inspired by LoginBackdropArt) -->
+    <g opacity="0.18" stroke="#93C5FD" stroke-width="0.7">
+      <line x1="0" y1="120" x2="800" y2="120" />
+      <line x1="0" y1="220" x2="800" y2="220" />
+      <line x1="0" y1="320" x2="800" y2="320" />
+      <line x1="0" y1="420" x2="800" y2="420" />
+      <line x1="0" y1="520" x2="800" y2="520" />
+      <line x1="120" y1="42" x2="120" y2="620" />
+      <line x1="680" y1="42" x2="680" y2="620" />
+    </g>
+    <path d="M0,152 Q400,72 800,152" fill="none" stroke="url(#goldLine)" stroke-width="1.6" />
+    <path d="M0,164 Q400,86 800,164" fill="none" stroke="#93C5FD" stroke-opacity="0.18" stroke-width="1" />
+
+    <!-- Subtle Academic Building Pediment behind header -->
+    <g transform="translate(400, 56)" opacity="0.24">
+      <polygon points="-92,48 0,24 92,48" fill="#1E3A63" stroke="#F5B82E" stroke-width="1.2" />
+      <rect x="-86" y="48" width="172" height="44" fill="#152C4E" stroke="#93C5FD" stroke-width="0.9" />
+      <rect x="-66" y="52" width="7" height="36" fill="#E2E8F0" />
+      <rect x="-36" y="52" width="7" height="36" fill="#E2E8F0" />
+      <rect x="29" y="52" width="7" height="36" fill="#E2E8F0" />
+      <rect x="59" y="52" width="7" height="36" fill="#E2E8F0" />
+    </g>
+
+    <!-- Brand Strip -->
+    <g transform="translate(274, 68)">
+      <!-- Academic Shield Crest -->
+      <rect x="0" y="4" width="52" height="52" rx="13" fill="#FFFFFF" stroke="#F5B82E" stroke-width="2" />
+      <path d="M26,12 L42,18 V29 C42,37 35,43 26,46 C17,43 10,37 10,29 V18 Z" fill="#0E2850" />
+      <polygon points="26,19 37,24 26,29 15,24" fill="#F5B82E" />
+      <path d="M19,27.5 V34 C19,36.5 22,38.5 26,38.5 C30,38.5 33,36.5 33,34 V27.5 L26,30.5 Z" fill="#FFFFFF" />
+
+      <text x="68" y="34" fill="#FFFFFF" font-family="Segoe UI, system-ui, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Idara<tspan fill="#F5B82E">Nest</tspan></text>
+      <text x="69" y="53" fill="#CBD5E1" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2">ACADEMIC &amp; INSTITUTE PORTAL</text>
+    </g>
+
+    <!-- Login Card with Drop Shadow -->
+    <g filter="url(#cardShadow)">
+      <rect x="195" y="162" width="410" height="414" rx="18" fill="#FFFFFF" />
+    </g>
+
+    <!-- Gold Top Accent inside Clipped Card -->
+    <g clip-path="url(#cardClip)">
+      <rect x="195" y="162" width="410" height="5" fill="#F5B82E" />
+    </g>
+
+    <!-- Login Card Typography & Pill -->
+    <rect x="229" y="186" width="212" height="22" rx="11" fill="#FEF3C7" />
+    <text x="335" y="200.5" text-anchor="middle" fill="#92400E" font-family="Segoe UI, system-ui, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8">INSTITUTIONAL WORKSPACE ACCESS</text>
+
+    <text x="229" y="232" fill="#0E2850" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="800">Welcome back</text>
+    <text x="229" y="252" fill="#64748B" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Sign in to manage academics, attendance, exams, and fee records.</text>
+
+    <!-- Field 1: Institution Code -->
+    <text x="229" y="280" fill="#1E293B" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">Institution Code</text>
+    <rect x="229" y="288" width="342" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="242" y="301" width="12" height="12" rx="2" fill="none" stroke="#64748B" stroke-width="1.4" />
+    <line x1="245" y1="305" x2="251" y2="305" stroke="#64748B" stroke-width="1.2" />
+    <text x="264" y="311" fill="#0F172A" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">IDN-2026-6554</text>
+    <rect x="497" y="297" width="62" height="20" rx="6" fill="#DCFCE7" />
+    <text x="528" y="310.5" text-anchor="middle" fill="#166534" font-family="Segoe UI, system-ui, sans-serif" font-size="9.5" font-weight="700">Verified</text>
+
+    <!-- Field 2: Email / Username -->
+    <text x="229" y="346" fill="#1E293B" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">Email / Username</text>
+    <rect x="229" y="354" width="342" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="241" y="368" width="14" height="10" rx="1.5" fill="none" stroke="#64748B" stroke-width="1.3" />
+    <path d="M241.5,369 L248,374 L254.5,369" fill="none" stroke="#64748B" stroke-width="1.3" />
+    <text x="264" y="377" fill="#334155" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="500">principal@institution.edu.pk</text>
+
+    <!-- Field 3: Password -->
+    <text x="229" y="412" fill="#1E293B" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">Password</text>
+    <rect x="229" y="420" width="342" height="38" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="243" y="436" width="10" height="8" rx="1.5" fill="none" stroke="#64748B" stroke-width="1.3" />
+    <path d="M245,436 v-2.5 a3,3 0 0 1 6,0 v2.5" fill="none" stroke="#64748B" stroke-width="1.3" />
+    <circle cx="268" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="279" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="290" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="301" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="312" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="323" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="334" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="345" cy="439" r="2.7" fill="#0F172A" />
+    <circle cx="356" cy="439" r="2.7" fill="#0F172A" />
+
+    <!-- Primary CTA Button -->
+    <rect x="229" y="476" width="342" height="44" rx="11" fill="url(#ctaGrad)" stroke="#F5B82E" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="400" y="502" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="800">Sign In to Campus Portal</text>
+
+    <!-- Bottom Card Trust Row -->
+    <line x1="229" y1="538" x2="571" y2="538" stroke="#E2E8F0" stroke-width="1" />
+    <circle cx="238" cy="555" r="4" fill="#F5B82E" />
+    <text x="249" y="558.5" fill="#475569" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="600">Encrypted Session &#8226; Student, Faculty, Parent &amp; Admin Portals</text>
+  </g>
+</svg>
